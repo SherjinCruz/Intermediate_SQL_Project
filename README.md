@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Intermediate SQL - Sales Analysis
 
 ## Overview
@@ -109,3 +110,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 - **Database:** PostgreSQL
 - **Analysis Tools:** PostgreSQL, DBeaver, PGadmin
 - **Visualization:** ChatGPT    
+=======
+# Intermediate_SQL_Project
+This is the intermediate project which is based on sales and analysis include customer retention, cohort analysis and retention analysis
+>>>>>>> cb5ea35dde6ced76f2e8f948db2c3ce158163de8
